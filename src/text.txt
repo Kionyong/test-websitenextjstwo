@@ -1,0 +1,10 @@
+How to fetch data form database CRUD
+1, Install : npm Install mysql2 ----> yes
+2, Create file .env.local (host,user,pwd, data) ---> yes
+3, Create folder app/data/db.ts ---> yes
+4, Create folder users/route.ts (GET, POST, PUT, DELETE)
+5, Create folder form
+      -folder create/page.tsx
+      -folder get/page.tsx
+      -folder edit/[id]/page.tsx
+6, create folder components for function deleteItem(methods : DELETE) called use in folder get/page.tsx use delete item.
